@@ -24,13 +24,15 @@ Enter number:
 
 number = int(input("Enter a number to create a collatz sequence: "))
 def collatz(num):
-    if(num%2==0):
-        print(number//2)
-        return number//2
-    else:
-        print(number*3 + 1)
-        return number*3 +1
-
+    try:
+        if(num%2==0):
+            print(number//2)
+            return number//2
+        else:
+            print(number*3 + 1)
+            return number*3 +1
+    except:
+        print('Please enter a number')
 
 while(number != 1 ):
     number =  collatz(number)
